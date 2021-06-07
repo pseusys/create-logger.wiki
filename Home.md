@@ -87,8 +87,8 @@ Function, logging nth line by default is called `printNthLine()`.
 ### Links
 Above all, there are three useful links in the upper right corner of the screen.
 * **GitHub**  
-  Leads to project github page (this page).
+  Leads to project github page.
 * **Wiki**  
-  Leads to project [wiki main page](https://github.com/pseusys/create-logger/wiki).
+  Leads to project wiki main page (this page).
 * **Build**  
   Leads to the last commit, that generated current version of website.
