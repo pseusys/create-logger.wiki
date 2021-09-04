@@ -4,7 +4,7 @@ Each terminal window line represents a log output message of your app.
 Each tab represents a mode of terminal and contains specific settings:
 
 ### STYLE tab
-Style tab is basically a WYSIWYG text editor with limited functionality.
+Style tab is a WYSIWYG text editor with limited functionality.
 In this mode terminal window is editable but **only one line at a time**.
 The active line is marked with white shadow around the line number.
 When a line becomes active, all other lines automatically become inactive and unresponsive to any actions.
