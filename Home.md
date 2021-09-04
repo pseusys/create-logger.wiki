@@ -81,7 +81,7 @@ For ease of navigation between ASCII escape sequences each code is styles respec
 E.g., code, making text blink, blinks, code, making font red, has red font etc.
 
 ### CODE tab
-Code tab contains no settings. In terminal window for each log line a logging function in selected PL is generated.  
+Code tab contains no settings. In terminal window for each log line a logging function in selected programming language is generated.  
 Function, logging nth line by default is called `printNthLine()`.
 
 ### Links
