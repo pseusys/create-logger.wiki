@@ -12,7 +12,7 @@ Following actions and shortcuts are supported:
 * _Selection_  
   You can select text contents of the active line (with mouse pointer or keyboard).
   Selected text is marked with pink bars - above and below it.
-* _line number click_  
+* _Line number click_  
   You can activate a line for editing by clicking on its number. The caret will be placed to the end of it.
 * _+ button click_  
   There is an additional fictional empty line in the bottom of terminal window, with '+' instead of number.
